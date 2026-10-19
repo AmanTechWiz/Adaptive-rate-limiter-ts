@@ -2,7 +2,6 @@
 
 Distributed, tier-aware API rate limiter — atomic token buckets in Redis (Lua), API-key identity, per-endpoint rules, and a self-tuning adaptive throttler.
 
-> **Temporary README** — full documentation lands in Phase 7.
 
 ## Status
 
