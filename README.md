@@ -32,7 +32,7 @@ npm test           # unit + integration tests (requires Redis)
 npm run typecheck
 ```
 
-Redis locally:
+Run Redis locally:
 
 ```bash
 docker run --name rl-redis -p 6379:6379 -d redis:7-alpine
