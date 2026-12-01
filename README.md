@@ -1,4 +1,4 @@
-# Adaptive Rate Limiter (TypeScript)
+# Adaptive Rate Limiter (TypeScript).
 
 Distributed, tier-aware API rate limiter — atomic token buckets in Redis (Lua), API-key identity, per-endpoint rules, and a self-tuning adaptive throttler.
 
